@@ -1,0 +1,12 @@
+# Eclipse settings folder
+.settings/
+
+# Compiled Java files
+bin/
+*.class
+
+# macOS system files
+.DS_Store
+
+# Logs
+*.log
